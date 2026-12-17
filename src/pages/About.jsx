@@ -1,9 +1,20 @@
+import Card from "../components/ProjectCard.jsx";
+import cards from "../data/cards.js"
+
 function About() {
   return (
-    <div className="p-8">
-      <h2 className="text-3xl font-bold">About Me</h2>
+    <div>
+      <h2 className="bg-yellow-200">About Me</h2>
+      {cards.map(card =>(
+        <Card 
+        key={card.id} 
+        myTitle={card.myTitle} 
+        mySubtitle={card.mySubtitle} 
+        myBlurb={card.myBlurb} />
+
+      ))}
     </div>
   )
 }
 
-export default About
+export default About;

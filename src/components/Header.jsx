@@ -7,7 +7,7 @@ function Header() {
         <Link to="/">Home</Link>
         <Link to="/about">About</Link>
         <Link to="/work">Portfolio</Link>
-        <Link to="/resume">Contact</Link>
+        <Link to="/resume">Resume</Link>
       </nav>
     </header>
   )
